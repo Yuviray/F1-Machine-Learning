@@ -1,0 +1,106 @@
+position,driver_number,number_of_laps,dnf,dns,dsq,duration,gap_to_leader,meeting_key,session_key,race,session_type,points
+1.0,16,33,False,False,False,80.267,0.0,1279,11227,Australia,Practice 1,
+2.0,44,30,False,False,False,80.736,0.469,1279,11227,Australia,Practice 1,
+3.0,3,27,False,False,False,80.789,0.522,1279,11227,Australia,Practice 1,
+4.0,6,24,False,False,False,81.087,0.82,1279,11227,Australia,Practice 1,
+5.0,41,22,False,False,False,81.313,1.046,1279,11227,Australia,Practice 1,
+6.0,81,21,False,False,False,81.342,1.075,1279,11227,Australia,Practice 1,
+7.0,63,26,False,False,False,81.371,1.104,1279,11227,Australia,Practice 1,
+8.0,12,24,False,False,False,81.376,1.109,1279,11227,Australia,Practice 1,
+9.0,5,23,False,False,False,81.696,1.429,1279,11227,Australia,Practice 1,
+10.0,27,21,False,False,False,81.969,1.702,1279,11227,Australia,Practice 1,
+11.0,31,28,False,False,False,82.161,1.894,1279,11227,Australia,Practice 1,
+12.0,55,30,False,False,False,82.323,2.056,1279,11227,Australia,Practice 1,
+13.0,30,28,False,False,False,82.613,2.346,1279,11227,Australia,Practice 1,
+14.0,87,25,False,False,False,82.682,2.415,1279,11227,Australia,Practice 1,
+15.0,23,24,False,False,False,83.13,2.863,1279,11227,Australia,Practice 1,
+16.0,43,26,False,False,False,83.325,3.058,1279,11227,Australia,Practice 1,
+17.0,77,24,False,False,False,84.022,3.755,1279,11227,Australia,Practice 1,
+18.0,10,27,False,False,False,84.035,3.768,1279,11227,Australia,Practice 1,
+19.0,1,7,False,False,False,84.391,4.124,1279,11227,Australia,Practice 1,
+20.0,11,14,False,False,False,84.62,4.353,1279,11227,Australia,Practice 1,
+21.0,18,3,False,False,False,110.334,30.067,1279,11227,Australia,Practice 1,
+1.0,81,26,False,False,False,79.729,0.0,1279,11228,Australia,Practice 2,
+2.0,12,31,False,False,False,79.943,0.214,1279,11228,Australia,Practice 2,
+3.0,63,28,False,False,False,80.049,0.32,1279,11228,Australia,Practice 2,
+4.0,44,32,False,False,False,80.05,0.321,1279,11228,Australia,Practice 2,
+5.0,16,30,False,False,False,80.291,0.562,1279,11228,Australia,Practice 2,
+6.0,3,13,False,False,False,80.366,0.637,1279,11228,Australia,Practice 2,
+7.0,1,29,False,False,False,80.794,1.065,1279,11228,Australia,Practice 2,
+8.0,41,30,False,False,False,80.922,1.193,1279,11228,Australia,Practice 2,
+9.0,6,28,False,False,False,80.941,1.212,1279,11228,Australia,Practice 2,
+10.0,31,29,False,False,False,81.179,1.45,1279,11228,Australia,Practice 2,
+11.0,87,31,False,False,False,81.326,1.597,1279,11228,Australia,Practice 2,
+12.0,27,34,False,False,False,81.351,1.622,1279,11228,Australia,Practice 2,
+13.0,30,29,False,False,False,81.358,1.629,1279,11228,Australia,Practice 2,
+14.0,5,28,False,False,False,81.668,1.939,1279,11228,Australia,Practice 2,
+15.0,23,32,False,False,False,81.847,2.118,1279,11228,Australia,Practice 2,
+16.0,10,16,False,False,False,82.167,2.438,1279,11228,Australia,Practice 2,
+17.0,55,10,False,False,False,82.253,2.524,1279,11228,Australia,Practice 2,
+18.0,43,27,False,False,False,82.619,2.89,1279,11228,Australia,Practice 2,
+19.0,77,28,False,False,False,83.66,3.931,1279,11228,Australia,Practice 2,
+20.0,14,18,False,False,False,84.662,4.933,1279,11228,Australia,Practice 2,
+21.0,18,13,False,False,False,85.816,6.087,1279,11228,Australia,Practice 2,
+22.0,11,2,False,False,False,,,1279,11228,Australia,Practice 2,
+1.0,63,23,False,False,False,79.053,0.0,1279,11229,Australia,Practice 3,
+2.0,44,22,False,False,False,79.669,0.616,1279,11229,Australia,Practice 3,
+3.0,16,20,False,False,False,79.827,0.774,1279,11229,Australia,Practice 3,
+4.0,81,17,False,False,False,80.087,1.034,1279,11229,Australia,Practice 3,
+5.0,6,15,False,False,False,80.137,1.084,1279,11229,Australia,Practice 3,
+6.0,3,15,False,False,False,80.197,1.144,1279,11229,Australia,Practice 3,
+7.0,12,18,False,False,False,80.324,1.271,1279,11229,Australia,Practice 3,
+8.0,1,22,False,False,False,80.443,1.39,1279,11229,Australia,Practice 3,
+9.0,5,19,False,False,False,80.459,1.406,1279,11229,Australia,Practice 3,
+10.0,87,18,False,False,False,80.778,1.725,1279,11229,Australia,Practice 3,
+11.0,41,15,False,False,False,80.838,1.785,1279,11229,Australia,Practice 3,
+12.0,30,13,False,False,False,80.89,1.837,1279,11229,Australia,Practice 3,
+13.0,31,19,False,False,False,80.983,1.93,1279,11229,Australia,Practice 3,
+14.0,27,22,False,False,False,81.067,2.014,1279,11229,Australia,Practice 3,
+15.0,10,26,False,False,False,81.071,2.018,1279,11229,Australia,Practice 3,
+16.0,43,22,False,False,False,81.413,2.36,1279,11229,Australia,Practice 3,
+17.0,23,17,False,False,False,81.664,2.611,1279,11229,Australia,Practice 3,
+18.0,14,20,False,False,False,82.72,3.667,1279,11229,Australia,Practice 3,
+19.0,77,12,False,False,False,83.514,4.461,1279,11229,Australia,Practice 3,
+20.0,11,21,False,False,False,84.397,5.344,1279,11229,Australia,Practice 3,
+21.0,55,1,False,False,False,,,1279,11229,Australia,Practice 3,
+1.0,63,22,False,False,False,"[79.507, 78.934, 78.518]","[0.0, 0.0, 0.0]",1279,11230,Australia,Qualifying,
+2.0,12,18,False,False,False,"[80.12, 79.435, 78.811]","[0.613, 0.501, 0.293]",1279,11230,Australia,Qualifying,
+3.0,6,19,False,False,False,"[80.023, 79.653, 79.303]","[0.516, 0.719, 0.785]",1279,11230,Australia,Qualifying,
+4.0,16,24,False,False,False,"[80.226, 79.357, 79.327]","[0.719, 0.423, 0.809]",1279,11230,Australia,Qualifying,
+5.0,81,26,False,False,False,"[79.664, 79.525, 79.38]","[0.157, 0.591, 0.862]",1279,11230,Australia,Qualifying,
+6.0,1,26,False,False,False,"[80.01, 79.882, 79.475]","[0.503, 0.948, 0.957]",1279,11230,Australia,Qualifying,
+7.0,44,25,False,False,False,"[79.811, 79.921, 79.478]","[0.304, 0.987, 0.96]",1279,11230,Australia,Qualifying,
+8.0,30,24,False,False,False,"[80.491, 80.144, 79.994]","[0.984, 1.21, 1.476]",1279,11230,Australia,Qualifying,
+9.0,41,25,False,False,False,"[80.409, 79.971, 81.247]","[0.902, 1.037, 2.729]",1279,11230,Australia,Qualifying,
+10.0,5,14,False,False,False,"[80.495, 80.221, None]","[0.988, 1.287, None]",1279,11230,Australia,Qualifying,
+11.0,27,18,False,False,False,"[81.024, 80.303, None]","[1.517, 1.369, None]",1279,11230,Australia,Qualifying,
+12.0,87,18,False,False,False,"[81.247, 80.311, None]","[1.74, 1.377, None]",1279,11230,Australia,Qualifying,
+13.0,31,18,False,False,False,"[80.759, 80.491, None]","[1.252, 1.557, None]",1279,11230,Australia,Qualifying,
+14.0,10,18,False,False,False,"[81.138, 80.501, None]","[1.631, 1.567, None]",1279,11230,Australia,Qualifying,
+15.0,23,19,False,False,False,"[81.051, 80.941, None]","[1.544, 2.007, None]",1279,11230,Australia,Qualifying,
+16.0,43,18,False,False,False,"[81.2, 81.27, None]","[1.693, 2.336, None]",1279,11230,Australia,Qualifying,
+17.0,14,10,False,False,False,"[81.969, None, None]","[2.462, None, None]",1279,11230,Australia,Qualifying,
+18.0,11,7,False,False,False,"[82.605, None, None]","[3.098, None, None]",1279,11230,Australia,Qualifying,
+19.0,77,8,False,False,False,"[83.244, None, None]","[3.737, None, None]",1279,11230,Australia,Qualifying,
+1.0,63,58,False,False,False,4986.801,0,1279,11234,Australia,Race,25.0
+2.0,12,58,False,False,False,4989.775,2.974,1279,11234,Australia,Race,18.0
+3.0,16,58,False,False,False,5002.32,15.519,1279,11234,Australia,Race,15.0
+4.0,44,58,False,False,False,5002.945,16.144,1279,11234,Australia,Race,12.0
+5.0,1,58,False,False,False,5038.542,51.741,1279,11234,Australia,Race,10.0
+6.0,3,58,False,False,False,5041.418,54.617,1279,11234,Australia,Race,8.0
+7.0,87,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,6.0
+8.0,41,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,4.0
+9.0,5,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,2.0
+10.0,10,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,1.0
+11.0,31,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,0.0
+12.0,23,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,0.0
+13.0,30,57,False,False,False,,+1 LAP,1279,11234,Australia,Race,0.0
+14.0,43,56,False,False,False,,+2 LAPS,1279,11234,Australia,Race,0.0
+15.0,55,56,False,False,False,,+2 LAPS,1279,11234,Australia,Race,0.0
+16.0,11,55,False,False,False,,+3 LAPS,1279,11234,Australia,Race,0.0
+,18,43,False,False,False,,+15 LAPS,1279,11234,Australia,Race,0.0
+,14,21,True,False,False,,,1279,11234,Australia,Race,0.0
+,77,15,True,False,False,,,1279,11234,Australia,Race,0.0
+,6,10,True,False,False,,,1279,11234,Australia,Race,0.0
+,81,0,False,True,False,,,1279,11234,Australia,Race,0.0
+,27,0,False,True,False,,,1279,11234,Australia,Race,0.0
